@@ -19,10 +19,10 @@ It works with LUKS (Debian, Ubuntu, Fedora, Arch Linux, NixOS) and with encrypte
 the guest storage of a Proxmox VE host.
 
 <p>
-  <img src="pair-and-unlock.gif" height="420" alt="Terminal: bootlatch-server pair, then the boot waiting for the phone">
+  <img src="pair-and-unlock.gif" height="560" alt="Terminal: bootlatch-server pair, then the boot waiting for the phone">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="request-dark.png">
-    <img src="request-light.png" height="420" alt="The app: unlock homelab?">
+    <img src="request-light.png" height="560" alt="The app: unlock homelab?">
   </picture>
 </p>
 
