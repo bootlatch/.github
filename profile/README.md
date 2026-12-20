@@ -28,22 +28,11 @@ the guest storage of a Proxmox VE host.
 
 ## The parts
 
-- **[bootlatch](https://github.com/bootlatch/bootlatch)**: the server that runs on the encrypted
-  machine (in the initrd, or as a service for a ZFS dataset), the command line client, and the
-  passkey page. Start here: [Get started](https://github.com/bootlatch/bootlatch/blob/main/docs/guide/start.md).
-- **[bootlatch-android](https://github.com/bootlatch/bootlatch-android)**: the Android app. It
-  shows who is asking, and answers after your fingerprint, with a key that stays in the phone's
-  secure hardware.
-- **[unlock.bootlat.ch](https://unlock.bootlat.ch)**: the passkey page, for unlocking from a
-  browser without the app.
-- **[rebuilds](https://github.com/bootlatch/rebuilds)**: independent rebuilds of every release.
-  Rebuilders build the release from source and publish signed hashes, so anyone can check that
-  the published files match the code.
-
-## Releases
-
-Releases are signed by the maintainers on hardware keys outside GitHub and logged in the
-[Sigsum](https://www.sigsum.org) transparency log. Packages for Debian and Ubuntu come from
-[apt.bootlat.ch](https://apt.bootlat.ch), the app from GitHub and Obtainium.
+- **bootlatch**: the server that runs on the encrypted machine (in the initrd, or as a service
+  for a ZFS dataset), and the command line client that approves from a laptop.
+- **The Android app**: it shows which machine is asking, and answers after your fingerprint,
+  with a key that stays in the phone's secure hardware.
+- **The passkey page** at [unlock.bootlat.ch](https://unlock.bootlat.ch): unlocking from a
+  browser, without the app.
 
 MIT licensed.
