@@ -19,11 +19,10 @@ have to open a port on your router. You do not need an account.
 bootlatch works with LUKS on Debian, Ubuntu, Fedora, Arch Linux and NixOS, and with encrypted ZFS,
 including the guest storage of a Proxmox VE host.
 
-<p>
-  <img src="pair-and-unlock.gif" height="560" alt="Terminal: bootlatch-server pair, then the boot waiting for the phone">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="request-dark.png">
-    <img src="request-light.png" height="560" alt="The app: unlock homelab?">
+    <source media="(prefers-color-scheme: dark)" srcset="app-dark.png">
+    <img src="app-light.png" width="520" alt="The app: an unlock request, and then the server list with the server unlocked">
   </picture>
 </p>
 
