@@ -4,12 +4,7 @@ SPDX-FileCopyrightText: 2026 The bootlatch contributors
 SPDX-License-Identifier: MIT
 -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
-  <img src="logo-light.svg" alt="bootlatch" height="56">
-</picture>
-
-**Unlock your encrypted server from anywhere.**
+<img src="social-card.png" alt="bootlatch: unlock your encrypted server from anywhere." width="100%">
 
 A server with an encrypted disk needs its password every time it starts. If nobody is there to type
 it, the disk stays locked. With bootlatch, the server waits for your approval instead. You see which
